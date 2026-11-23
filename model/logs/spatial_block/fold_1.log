@@ -1,0 +1,61 @@
+2026-11-20 21:20:06 | =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-11-20 21:20:06 | FOLD 1/5
+2026-11-20 21:20:06 | =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-11-20 21:20:42 | Epoch 1/50
+2026-11-20 21:21:33 | Train Loss: 1.1392 | Train F1-macro: 0.4689 | Val Loss: 0.9025 | Val F1-macro: 0.6335 | Val Accuracy: 0.6421 | Val Precision Macro: 0.6633 | Val Recall Macro: 0.6216
+2026-11-20 21:21:34 | Early stopping - patience: 5
+2026-11-20 21:21:34 | Epoch 2/50
+2026-11-20 21:22:21 | Train Loss: 0.8531 | Train F1-macro: 0.6061 | Val Loss: 0.8897 | Val F1-macro: 0.4994 | Val Accuracy: 0.5406 | Val Precision Macro: 0.5674 | Val Recall Macro: 0.5874
+2026-11-20 21:22:21 | Early stopping - patience: 5
+2026-11-20 21:22:21 | Epoch 3/50
+2026-11-20 21:23:09 | Train Loss: 0.7903 | Train F1-macro: 0.6483 | Val Loss: 0.7102 | Val F1-macro: 0.6827 | Val Accuracy: 0.6853 | Val Precision Macro: 0.6910 | Val Recall Macro: 0.6791
+2026-11-20 21:23:09 | Early stopping - patience: 5
+2026-11-20 21:23:09 | Epoch 4/50
+2026-11-20 21:23:57 | Train Loss: 0.7379 | Train F1-macro: 0.6615 | Val Loss: 0.7304 | Val F1-macro: 0.6688 | Val Accuracy: 0.6624 | Val Precision Macro: 0.7075 | Val Recall Macro: 0.6609
+2026-11-20 21:23:57 | Early stopping - patience: 4
+2026-11-20 21:23:57 | Epoch 5/50
+2026-11-20 21:24:45 | Train Loss: 0.6911 | Train F1-macro: 0.6879 | Val Loss: 0.7100 | Val F1-macro: 0.6566 | Val Accuracy: 0.6599 | Val Precision Macro: 0.6785 | Val Recall Macro: 0.6761
+2026-11-20 21:24:45 | Early stopping - patience: 3
+2026-11-20 21:24:45 | Epoch 6/50
+2026-11-20 21:25:32 | Train Loss: 0.6543 | Train F1-macro: 0.7207 | Val Loss: 0.6803 | Val F1-macro: 0.6844 | Val Accuracy: 0.6954 | Val Precision Macro: 0.6793 | Val Recall Macro: 0.7028
+2026-11-20 21:25:33 | Early stopping - patience: 5
+2026-11-20 21:25:33 | Epoch 7/50
+2026-11-20 21:26:20 | Train Loss: 0.6300 | Train F1-macro: 0.7236 | Val Loss: 0.7021 | Val F1-macro: 0.7026 | Val Accuracy: 0.6954 | Val Precision Macro: 0.7163 | Val Recall Macro: 0.7050
+2026-11-20 21:26:20 | Early stopping - patience: 4
+2026-11-20 21:26:20 | Epoch 8/50
+2026-11-20 21:27:07 | Train Loss: 0.6302 | Train F1-macro: 0.7157 | Val Loss: 0.7049 | Val F1-macro: 0.6815 | Val Accuracy: 0.6726 | Val Precision Macro: 0.7013 | Val Recall Macro: 0.6843
+2026-11-20 21:27:07 | Early stopping - patience: 3
+2026-11-20 21:27:07 | Epoch 9/50
+2026-11-20 21:27:51 | Train Loss: 0.5776 | Train F1-macro: 0.7456 | Val Loss: 0.6938 | Val F1-macro: 0.6927 | Val Accuracy: 0.6904 | Val Precision Macro: 0.7114 | Val Recall Macro: 0.6888
+2026-11-20 21:27:51 | Early stopping - patience: 2
+2026-11-20 21:27:51 | Epoch 10/50
+2026-11-20 21:28:32 | Train Loss: 0.5937 | Train F1-macro: 0.7404 | Val Loss: 0.6905 | Val F1-macro: 0.6974 | Val Accuracy: 0.6954 | Val Precision Macro: 0.6995 | Val Recall Macro: 0.7081
+2026-11-20 21:28:32 | Early stopping - patience: 1
+2026-11-20 21:28:32 | Epoch 11/50
+2026-11-20 21:29:13 | Train Loss: 0.5497 | Train F1-macro: 0.7758 | Val Loss: 0.6358 | Val F1-macro: 0.7318 | Val Accuracy: 0.7335 | Val Precision Macro: 0.7479 | Val Recall Macro: 0.7213
+2026-11-20 21:29:13 | Early stopping - patience: 5
+2026-11-20 21:29:13 | Epoch 12/50
+2026-11-20 21:29:57 | Train Loss: 0.5294 | Train F1-macro: 0.7713 | Val Loss: 0.6494 | Val F1-macro: 0.6962 | Val Accuracy: 0.7157 | Val Precision Macro: 0.6963 | Val Recall Macro: 0.7039
+2026-11-20 21:29:57 | Early stopping - patience: 4
+2026-11-20 21:29:57 | Epoch 13/50
+2026-11-20 21:30:39 | Train Loss: 0.5154 | Train F1-macro: 0.7905 | Val Loss: 0.6644 | Val F1-macro: 0.7239 | Val Accuracy: 0.7208 | Val Precision Macro: 0.7509 | Val Recall Macro: 0.7176
+2026-11-20 21:30:39 | Early stopping - patience: 3
+2026-11-20 21:30:39 | Epoch 14/50
+2026-11-20 21:31:21 | Train Loss: 0.4992 | Train F1-macro: 0.7907 | Val Loss: 0.6330 | Val F1-macro: 0.7146 | Val Accuracy: 0.7284 | Val Precision Macro: 0.7361 | Val Recall Macro: 0.7056
+2026-11-20 21:31:22 | Early stopping - patience: 5
+2026-11-20 21:31:22 | Epoch 15/50
+2026-11-20 21:32:05 | Train Loss: 0.5010 | Train F1-macro: 0.8065 | Val Loss: 0.6403 | Val F1-macro: 0.7184 | Val Accuracy: 0.7284 | Val Precision Macro: 0.7143 | Val Recall Macro: 0.7241
+2026-11-20 21:32:05 | Early stopping - patience: 4
+2026-11-20 21:32:05 | Epoch 16/50
+2026-11-20 21:32:48 | Train Loss: 0.4762 | Train F1-macro: 0.8032 | Val Loss: 0.6338 | Val F1-macro: 0.7199 | Val Accuracy: 0.7234 | Val Precision Macro: 0.7182 | Val Recall Macro: 0.7248
+2026-11-20 21:32:48 | Early stopping - patience: 3
+2026-11-20 21:32:48 | Epoch 17/50
+2026-11-20 21:33:30 | Train Loss: 0.4448 | Train F1-macro: 0.8181 | Val Loss: 0.6554 | Val F1-macro: 0.7204 | Val Accuracy: 0.7183 | Val Precision Macro: 0.7371 | Val Recall Macro: 0.7168
+2026-11-20 21:33:30 | Early stopping - patience: 2
+2026-11-20 21:33:30 | Epoch 18/50
+2026-11-20 21:34:13 | Train Loss: 0.4463 | Train F1-macro: 0.8194 | Val Loss: 0.6699 | Val F1-macro: 0.7175 | Val Accuracy: 0.7132 | Val Precision Macro: 0.7297 | Val Recall Macro: 0.7175
+2026-11-20 21:34:13 | Early stopping - patience: 1
+2026-11-20 21:34:13 | Epoch 19/50
+2026-11-20 21:34:55 | Train Loss: 0.4537 | Train F1-macro: 0.7941 | Val Loss: 0.6369 | Val F1-macro: 0.7460 | Val Accuracy: 0.7462 | Val Precision Macro: 0.7537 | Val Recall Macro: 0.7439
+2026-11-20 21:34:55 | Early stopping - patience: 0
+2026-11-20 21:34:55 | Early stopping.

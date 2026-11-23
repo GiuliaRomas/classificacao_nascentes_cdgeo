@@ -1,0 +1,36 @@
+2026-11-20 22:34:22 | Epoch 1/15
+2026-11-20 22:35:22 | Train Loss: 1.0805 | Train F1: 0.4987 
+2026-11-20 22:35:22 | Epoch 2/15
+2026-11-20 22:36:23 | Train Loss: 0.8186 | Train F1: 0.6321 
+2026-11-20 22:36:23 | Epoch 3/15
+2026-11-20 22:37:21 | Train Loss: 0.7519 | Train F1: 0.6622 
+2026-11-20 22:37:21 | Epoch 4/15
+2026-11-20 22:38:21 | Train Loss: 0.7026 | Train F1: 0.6780 
+2026-11-20 22:38:21 | Epoch 5/15
+2026-11-20 22:39:21 | Train Loss: 0.6727 | Train F1: 0.7032 
+2026-11-20 22:39:21 | Epoch 6/15
+2026-11-20 22:40:21 | Train Loss: 0.6475 | Train F1: 0.7048 
+2026-11-20 22:40:21 | Epoch 7/15
+2026-11-20 22:41:23 | Train Loss: 0.6231 | Train F1: 0.7210 
+2026-11-20 22:41:23 | Epoch 8/15
+2026-11-20 22:42:30 | Train Loss: 0.6047 | Train F1: 0.7438 
+2026-11-20 22:42:30 | Epoch 9/15
+2026-11-20 22:43:31 | Train Loss: 0.5880 | Train F1: 0.7390 
+2026-11-20 22:43:31 | Epoch 10/15
+2026-11-20 22:44:31 | Train Loss: 0.5673 | Train F1: 0.7607 
+2026-11-20 22:44:31 | Epoch 11/15
+2026-11-20 22:45:30 | Train Loss: 0.5573 | Train F1: 0.7544 
+2026-11-20 22:45:30 | Epoch 12/15
+2026-11-20 22:46:32 | Train Loss: 0.5375 | Train F1: 0.7769 
+2026-11-20 22:46:32 | Epoch 13/15
+2026-11-20 22:47:30 | Train Loss: 0.5302 | Train F1: 0.7722 
+2026-11-20 22:47:30 | Epoch 14/15
+2026-11-20 22:48:31 | Train Loss: 0.5086 | Train F1: 0.7885 
+2026-11-20 22:48:31 | Epoch 15/15
+2026-11-20 22:49:34 | Train Loss: 0.5172 | Train F1: 0.7909 
+2026-11-20 22:49:38 | =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-11-20 22:49:38 | Treinamento final concluído!
+2026-11-20 22:49:38 | =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-11-20 22:49:38 | Tempo de treinamento: 15.21 minutos
+2026-11-20 22:49:38 | Modelo salvo em: C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\checkpoints\spatial_block\final_model.pth
+2026-11-20 22:49:38 | Resultados salvos em: C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\results\spatial_block\final_model

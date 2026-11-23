@@ -1,0 +1,18 @@
+fid,path,true_label,predicted_label,confidence
+fid_1519320,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Conservada\fid_1519320.png,Conservada,Moderada,0.6077855229377747
+fid_554546,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Moderada\fid_554546.png,Moderada,Conservada,0.5852927565574646
+fid_639552,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Moderada\fid_639552.png,Moderada,Baixa,0.595842182636261
+fid_1230253,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_1230253.png,Baixa,Não Conservada,0.47417086362838745
+fid_1390740,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_1390740.png,Baixa,Moderada,0.7965652346611023
+fid_1592752,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_1592752.png,Baixa,Moderada,0.36569297313690186
+fid_1714024,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_1714024.png,Baixa,Moderada,0.5778203010559082
+fid_1714508,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_1714508.png,Baixa,Moderada,0.4287663996219635
+fid_1880554,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_1880554.png,Baixa,Não Conservada,0.8486450910568237
+fid_1992603,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_1992603.png,Baixa,Não Conservada,0.57527095079422
+fid_514653,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_514653.png,Baixa,Moderada,0.6827149987220764
+fid_817631,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_817631.png,Baixa,Não Conservada,0.9046974182128906
+fid_1160968,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Não Conservada\fid_1160968.png,Não Conservada,Baixa,0.5932452082633972
+fid_1273895,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Não Conservada\fid_1273895.png,Não Conservada,Baixa,0.5858017206192017
+fid_1307470,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Não Conservada\fid_1307470.png,Não Conservada,Baixa,0.5227138996124268
+fid_196853,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Não Conservada\fid_196853.png,Não Conservada,Baixa,0.8102777600288391
+fid_431121,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Não Conservada\fid_431121.png,Não Conservada,Baixa,0.840057373046875
