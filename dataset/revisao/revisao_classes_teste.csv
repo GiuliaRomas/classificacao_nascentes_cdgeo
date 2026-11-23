@@ -1,0 +1,179 @@
+fid,conjunto,classe_original,classe_revisada,status,
+17936,teste,baixa,moderada,valida,-
+30509,teste,baixa,baixa,invalida,sem app
+35372,teste,baixa,não preservada,valida,-
+39658,teste,baixa,moderada,valida,-
+50007,teste,baixa,moderada,valida,-
+156240,teste,baixa,moderada,valida,-
+192686,teste,baixa,moderada,valida,-
+213649,teste,baixa,moderada,valida,-
+269856,teste,baixa,moderada,valida,-
+311257,teste,baixa,moderada,valida,-
+326552,teste,baixa,não preservada,valida,-
+354349,teste,baixa,não preservada,valida,-
+370271,teste,baixa,moderada,valida,-
+399249,teste,baixa,moderada,valida,-
+401025,teste,baixa,moderada,valida,-
+419356,teste,baixa,moderada,valida,-
+489550,teste,baixa,moderada,valida,-
+540444,teste,baixa,moderada,valida,-
+561441,teste,baixa,moderada,valida,-
+597149,teste,baixa,baixa,invalida,sem app
+622461,teste,baixa,moderada,valida,-
+626979,teste,baixa,preservada,valida,-
+677657,teste,baixa,preservada,valida,-
+752426,teste,baixa,não preservada,valida,-
+878959,teste,baixa,baixa,invalida,-
+903876,teste,baixa,baixa,invalida,app grande
+908495,teste,baixa,baixa,invalida,app grande
+933966,teste,baixa,preservada,valida,-
+942375,teste,baixa,preservada,valida,-
+966382,teste,baixa,preservada,valida,-
+972168,teste,baixa,moderada,valida,-
+1132589,teste,baixa,baixa,invalida,-
+1192519,teste,baixa,baixa,invalida,sem grande
+1207919,teste,baixa,não preservada,valida,-
+1230358,teste,baixa,moderada,valida,-
+1341563,teste,baixa,preservada,valida,-
+1347701,teste,baixa,preservada,valida,-
+1368662,teste,baixa,preservada,valida,-
+1433063,teste,baixa,moderada,valida,-
+1543142,teste,baixa,preservada,valida,-
+1543186,teste,baixa,preservada,valida,-
+1608022,teste,baixa,preservada,valida,-
+1606253,teste,baixa,moderada,valida,-
+1696324,teste,baixa,moderada,valida,-
+1732054,teste,baixa,baixa,invalida,não centralizado
+1789474,teste,baixa,preservada,valida,-
+1907352,teste,baixa,moderada,valida,-
+1928230,teste,baixa,moderada,valida,-
+1949857,teste,baixa,preservada,valida,-
+1961468,teste,baixa,moderada,valida,-
+2012442,teste,baixa,moderada,valida,-
+2114740,teste,baixa,preservada,valida,-
+2201876,teste,baixa,preservada,valida,-
+2300578,teste,baixa,moderada,valida,-
+2327358,teste,baixa,moderada,valida,-
+12075,teste,moderada,baixa,valida,-
+44400,teste,moderada,preservada,valida,-
+179745,teste,moderada,preservada,valida,-
+229539,teste,moderada,preservada,valida,-
+325149,teste,moderada,baixa,valida,-
+339217,teste,moderada,preservada,valida,-
+349950,teste,moderada,baixa,valida,-
+412145,teste,moderada,preservada,valida,-
+487513,teste,moderada,moderada,invalida,sem app
+489566,teste,moderada,preservada,valida,-
+627200,teste,moderada,preservada,valida,-
+704267,teste,moderada,preservada,valida,-
+780520,teste,moderada,preservada,valida,-
+785127,teste,moderada,preservada,valida,-
+860071,teste,moderada,preservada,valida,-
+901624,teste,moderada,preservada,valida,-
+965377,teste,moderada,baixa,valida,-
+1023108,teste,moderada,preservada,valida,-
+1072626,teste,moderada,preservada,valida,-
+1096104,teste,moderada,preservada,valida,-
+1166113,teste,moderada,preservada,valida,-
+1196082,teste,moderada,baixa,valida,-
+1196244,teste,moderada,baixa,valida,-
+1250400,teste,moderada,preservada,valida,-
+1353910,teste,moderada,preservada,valida,-
+1396613,teste,moderada,não preservada,valida,-
+1461847,teste,moderada,não preservada,valida,-
+1486181,teste,moderada,preservada,valida,-
+1542795,teste,moderada,preservada,valida,-
+1543377,teste,moderada,preservada,valida,-
+1559914,teste,moderada,baixa,valida,-
+1564121,teste,moderada,não preservada,valida,-
+1595788,teste,moderada,preservada,valida,-
+1655240,teste,moderada,moderada,invalida,app grande
+1732502,teste,moderada,baixa,valida,-
+1733775,teste,moderada,moderada,invalida,-
+1807733,teste,moderada,preservada,valida,-
+1857099,teste,moderada,não preservada,valida,-
+1857238,teste,moderada,baixa,valida,-
+1876961,teste,moderada,preservada,valida,-
+2025872,teste,moderada,preservada,valida,-
+2068915,teste,moderada,preservada,valida,-
+2103994,teste,moderada,preservada,valida,-
+2138066,teste,moderada,preservada,valida,-
+2201748,teste,moderada,preservada,valida,-
+2312489,teste,moderada,preservada,valida,-
+2337605,teste,moderada,preservada,valida,-
+2371480,teste,moderada,preservada,valida,-
+2383448,teste,moderada,preservada,valida,-
+2403465,teste,moderada,preservada,valida,-
+9714,teste,não preservada,moderada,valida,-
+13314,teste,não preservada,moderada,valida,-
+28762,teste,não preservada,baixa,valida,-
+82317,teste,não preservada,baixa,valida,-
+139844,teste,não preservada,moderada,valida,-
+143921,teste,não preservada,baixa,valida,-
+150233,teste,não preservada,baixa,valida,-
+158356,teste,não preservada,baixa,valida,-
+210606,teste,não preservada,baixa,valida,-
+257515,teste,não preservada,baixa,valida,-
+283886,teste,não preservada,baixa,valida,-
+370130,teste,não preservada,baixa,valida,-
+382781,teste,não preservada,baixa,valida,-
+389878,teste,não preservada,moderada,valida,-
+400899,teste,não preservada,baixa,valida,-
+451154,teste,não preservada,moderada,valida,-
+531588,teste,não preservada,baixa,valida,-
+589093,teste,não preservada,baixa,valida,-
+598075,teste,não preservada,baixa,valida,-
+626784,teste,não preservada,preservada,valida,-
+626934,teste,não preservada,preservada,valida,-
+636757,teste,não preservada,moderada,valida,-
+650523,teste,não preservada,baixa,valida,-
+701610,teste,não preservada,baixa,valida,-
+783506,teste,não preservada,baixa,valida,-
+785576,teste,não preservada,moderada,valida,-
+787243,teste,não preservada,moderada,valida,-
+828715,teste,não preservada,baixa,valida,-
+864314,teste,não preservada,baixa,valida,-
+878273,teste,não preservada,baixa,valida,-
+879810,teste,não preservada,baixa,valida,-
+902088,teste,não preservada,baixa,valida,-
+909478,teste,não preservada,baixa,valida,-
+917321,teste,não preservada,baixa,valida,-
+927108,teste,não preservada,baixa,valida,-
+990249,teste,não preservada,baixa,valida,-
+1005570,teste,não preservada,baixa,valida,-
+1063389,teste,não preservada,baixa,valida,-
+1085734,teste,não preservada,moderada,valida,-
+1105977,teste,não preservada,baixa,valida,-
+1228988,teste,não preservada,moderada,valida,-
+1258243,teste,não preservada,baixa,valida,-
+1260320,teste,não preservada,baixa,valida,-
+1393318,teste,não preservada,moderada,valida,-
+1393633,teste,não preservada,moderada,valida,-
+1464737,teste,não preservada,baixa,valida,-
+1486604,teste,não preservada,baixa,valida,-
+1494440,teste,não preservada,baixa,valida,-
+1543257,teste,não preservada,preservada,valida,-
+1543303,teste,não preservada,preservada,valida,-
+1558183,teste,não preservada,preservada,valida,-
+1606110,teste,não preservada,moderada,valida,-
+1630559,teste,não preservada,moderada,valida,-
+1748299,teste,não preservada,baixa,valida,-
+1811541,teste,não preservada,baixa,valida,-
+1823833,teste,não preservada,baixa,valida,-
+2226226,teste,não preservada,moderada,valida,-
+2307950,teste,não preservada,baixa,valida,-
+2334517,teste,não preservada,moderada,valida,-
+1456,teste,preservada,moderada,valida,-
+71271,teste,preservada,não preservada,valida,-
+166704,teste,preservada,moderada,valida,-
+613859,teste,preservada,moderada,valida,-
+779251,teste,preservada,moderada,valida,-
+817652,teste,preservada,não preservada,valida,-
+869667,teste,preservada,moderada,valida,-
+923844,teste,preservada,moderada,valida,-
+1711485,teste,preservada,não preservada,valida,-
+1757114,teste,preservada,não preservada,valida,-
+2005716,teste,preservada,moderada,valida,-
+2113427,teste,preservada,baixa,valida,-
+2190092,teste,preservada,preservada,invalida,não centralizado
+2345867,teste,preservada,moderada,valida,-

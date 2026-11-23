@@ -1,0 +1,89 @@
+ugrhi_nome,preservacao,N,n_min,disponivel,n_extra,n_amostra
+Aguapeí,Baixa,1960,22,1938,1,23
+Aguapeí,Moderada,978,22,956,0,22
+Aguapeí,Não Preservada,6062,22,6040,2,24
+Aguapeí,Preservada,249,22,227,0,22
+Alto Paranapanema,Baixa,7865,22,7843,2,24
+Alto Paranapanema,Moderada,11391,22,11369,3,25
+Alto Paranapanema,Não Preservada,8186,22,8164,2,24
+Alto Paranapanema,Preservada,7425,22,7403,2,24
+Alto Tietê,Baixa,958,22,936,0,22
+Alto Tietê,Moderada,1634,22,1612,0,22
+Alto Tietê,Não Preservada,896,22,874,0,22
+Alto Tietê,Preservada,2075,22,2053,1,23
+Baixada Santista,Baixa,252,22,230,0,22
+Baixada Santista,Moderada,680,22,658,0,22
+Baixada Santista,Não Preservada,124,22,102,0,22
+Baixada Santista,Preservada,2478,22,2456,1,23
+Baixo Pardo/ Grande,Baixa,351,22,329,0,22
+Baixo Pardo/ Grande,Moderada,633,22,611,0,22
+Baixo Pardo/ Grande,Não Preservada,436,22,414,0,22
+Baixo Pardo/ Grande,Preservada,269,22,247,0,22
+Baixo Tietê,Baixa,1424,22,1402,0,22
+Baixo Tietê,Moderada,752,22,730,0,22
+Baixo Tietê,Não Preservada,4391,22,4369,1,23
+Baixo Tietê,Preservada,161,22,139,0,22
+Litoral Norte,Baixa,24,22,2,0,22
+Litoral Norte,Moderada,64,22,42,0,22
+Litoral Norte,Não Preservada,13,13,0,0,13
+Litoral Norte,Preservada,1047,22,1025,0,22
+Mantiqueira,Baixa,392,22,370,0,22
+Mantiqueira,Moderada,395,22,373,0,22
+Mantiqueira,Não Preservada,649,22,627,0,22
+Mantiqueira,Preservada,634,22,612,0,22
+Mogi-Guaçu,Baixa,2624,22,2602,1,23
+Mogi-Guaçu,Moderada,3930,22,3908,1,23
+Mogi-Guaçu,Não Preservada,4685,22,4663,1,23
+Mogi-Guaçu,Preservada,1498,22,1476,0,22
+Médio Paranapanema,Baixa,2720,22,2698,1,23
+Médio Paranapanema,Moderada,3481,22,3459,1,23
+Médio Paranapanema,Não Preservada,2904,22,2882,1,23
+Médio Paranapanema,Preservada,1131,22,1109,0,22
+Paraíba do Sul,Baixa,7816,22,7794,2,24
+Paraíba do Sul,Moderada,10199,22,10177,3,25
+Paraíba do Sul,Não Preservada,14781,22,14759,4,26
+Paraíba do Sul,Preservada,9467,22,9445,3,25
+Pardo,Baixa,2128,22,2106,1,23
+Pardo,Moderada,3284,22,3262,1,23
+Pardo,Não Preservada,3336,22,3314,1,23
+Pardo,Preservada,1345,22,1323,0,22
+Peixe,Baixa,2286,22,2264,1,23
+Peixe,Moderada,1220,22,1198,0,22
+Peixe,Não Preservada,5730,22,5708,2,24
+Peixe,Preservada,263,22,241,0,22
+Piracicaba/Capivari/Jundaí,Baixa,6755,22,6733,2,24
+Piracicaba/Capivari/Jundaí,Moderada,6252,22,6230,2,24
+Piracicaba/Capivari/Jundaí,Não Preservada,11830,22,11808,3,25
+Piracicaba/Capivari/Jundaí,Preservada,3086,22,3064,1,23
+Pontal do Paranapanema,Baixa,2062,22,2040,1,23
+Pontal do Paranapanema,Moderada,1387,22,1365,0,22
+Pontal do Paranapanema,Não Preservada,4429,22,4407,1,23
+Pontal do Paranapanema,Preservada,283,22,261,0,22
+Ribeira de Iguape e Litoral Sul,Baixa,3873,22,3851,1,23
+Ribeira de Iguape e Litoral Sul,Moderada,7102,22,7080,2,24
+Ribeira de Iguape e Litoral Sul,Não Preservada,2779,22,2757,1,23
+Ribeira de Iguape e Litoral Sul,Preservada,26463,22,26441,7,29
+Sapucaí/ Grande,Baixa,1348,22,1326,0,22
+Sapucaí/ Grande,Moderada,2590,22,2568,1,23
+Sapucaí/ Grande,Não Preservada,1109,22,1087,0,22
+Sapucaí/ Grande,Preservada,1074,22,1052,0,22
+São José dos Dourados,Baixa,1013,22,991,0,22
+São José dos Dourados,Moderada,601,22,579,0,22
+São José dos Dourados,Não Preservada,2819,22,2797,1,23
+São José dos Dourados,Preservada,71,22,49,0,22
+Tietê/ Sorocaba,Baixa,3905,22,3883,1,23
+Tietê/ Sorocaba,Moderada,4839,22,4817,1,23
+Tietê/ Sorocaba,Não Preservada,6235,22,6213,2,24
+Tietê/ Sorocaba,Preservada,2463,22,2441,1,23
+Tietê/Batalha,Baixa,2147,22,2125,1,23
+Tietê/Batalha,Moderada,1790,22,1768,0,22
+Tietê/Batalha,Não Preservada,4325,22,4303,1,23
+Tietê/Batalha,Preservada,402,22,380,0,22
+Tietê/Jacaré,Baixa,1350,22,1328,0,22
+Tietê/Jacaré,Moderada,1953,22,1931,1,23
+Tietê/Jacaré,Não Preservada,2107,22,2085,1,23
+Tietê/Jacaré,Preservada,686,22,664,0,22
+Turvo/ Grande,Baixa,2205,22,2183,1,23
+Turvo/ Grande,Moderada,1679,22,1657,0,22
+Turvo/ Grande,Não Preservada,4737,22,4715,1,23
+Turvo/ Grande,Preservada,272,22,250,0,22
