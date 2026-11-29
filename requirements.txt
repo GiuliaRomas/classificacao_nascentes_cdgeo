@@ -1,0 +1,24 @@
+# Aprendizado de máquina
+torch
+torchvision
+scikit-learn
+scipy
+tqdm
+
+# Dados, imagens e geoprocessamento
+numpy
+pandas
+Pillow
+requests
+geopandas
+shapely
+pyogrio
+
+# Estatística espacial e visualização
+libpysal
+esda
+matplotlib
+seaborn
+
+# Notebooks
+jupyter

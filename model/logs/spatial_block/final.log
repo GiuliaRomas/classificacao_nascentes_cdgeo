@@ -1,36 +1,40 @@
-2026-11-20 22:34:22 | Epoch 1/15
-2026-11-20 22:35:22 | Train Loss: 1.0805 | Train F1: 0.4987 
-2026-11-20 22:35:22 | Epoch 2/15
-2026-11-20 22:36:23 | Train Loss: 0.8186 | Train F1: 0.6321 
-2026-11-20 22:36:23 | Epoch 3/15
-2026-11-20 22:37:21 | Train Loss: 0.7519 | Train F1: 0.6622 
-2026-11-20 22:37:21 | Epoch 4/15
-2026-11-20 22:38:21 | Train Loss: 0.7026 | Train F1: 0.6780 
-2026-11-20 22:38:21 | Epoch 5/15
-2026-11-20 22:39:21 | Train Loss: 0.6727 | Train F1: 0.7032 
-2026-11-20 22:39:21 | Epoch 6/15
-2026-11-20 22:40:21 | Train Loss: 0.6475 | Train F1: 0.7048 
-2026-11-20 22:40:21 | Epoch 7/15
-2026-11-20 22:41:23 | Train Loss: 0.6231 | Train F1: 0.7210 
-2026-11-20 22:41:23 | Epoch 8/15
-2026-11-20 22:42:30 | Train Loss: 0.6047 | Train F1: 0.7438 
-2026-11-20 22:42:30 | Epoch 9/15
-2026-11-20 22:43:31 | Train Loss: 0.5880 | Train F1: 0.7390 
-2026-11-20 22:43:31 | Epoch 10/15
-2026-11-20 22:44:31 | Train Loss: 0.5673 | Train F1: 0.7607 
-2026-11-20 22:44:31 | Epoch 11/15
-2026-11-20 22:45:30 | Train Loss: 0.5573 | Train F1: 0.7544 
-2026-11-20 22:45:30 | Epoch 12/15
-2026-11-20 22:46:32 | Train Loss: 0.5375 | Train F1: 0.7769 
-2026-11-20 22:46:32 | Epoch 13/15
-2026-11-20 22:47:30 | Train Loss: 0.5302 | Train F1: 0.7722 
-2026-11-20 22:47:30 | Epoch 14/15
-2026-11-20 22:48:31 | Train Loss: 0.5086 | Train F1: 0.7885 
-2026-11-20 22:48:31 | Epoch 15/15
-2026-11-20 22:49:34 | Train Loss: 0.5172 | Train F1: 0.7909 
-2026-11-20 22:49:38 | =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
-2026-11-20 22:49:38 | Treinamento final concluído!
-2026-11-20 22:49:38 | =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
-2026-11-20 22:49:38 | Tempo de treinamento: 15.21 minutos
-2026-11-20 22:49:38 | Modelo salvo em: C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\checkpoints\spatial_block\final_model.pth
-2026-11-20 22:49:38 | Resultados salvos em: C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\results\spatial_block\final_model
+2026-11-28 23:30:00 | Epoch 1/17
+2026-11-28 23:30:40 | Train Loss: 1.0662 | Train F1: 0.5215 
+2026-11-28 23:30:40 | Epoch 2/17
+2026-11-28 23:31:28 | Train Loss: 0.8113 | Train F1: 0.6258 
+2026-11-28 23:31:28 | Epoch 3/17
+2026-11-28 23:32:24 | Train Loss: 0.7201 | Train F1: 0.6711 
+2026-11-28 23:32:24 | Epoch 4/17
+2026-11-28 23:33:28 | Train Loss: 0.6801 | Train F1: 0.7159 
+2026-11-28 23:33:28 | Epoch 5/17
+2026-11-28 23:34:19 | Train Loss: 0.6622 | Train F1: 0.7106 
+2026-11-28 23:34:19 | Epoch 6/17
+2026-11-28 23:35:00 | Train Loss: 0.6336 | Train F1: 0.7317 
+2026-11-28 23:35:00 | Epoch 7/17
+2026-11-28 23:35:42 | Train Loss: 0.5757 | Train F1: 0.7590 
+2026-11-28 23:35:42 | Epoch 8/17
+2026-11-28 23:36:24 | Train Loss: 0.5716 | Train F1: 0.7444 
+2026-11-28 23:36:24 | Epoch 9/17
+2026-11-28 23:37:26 | Train Loss: 0.5636 | Train F1: 0.7484 
+2026-11-28 23:37:26 | Epoch 10/17
+2026-11-28 23:38:35 | Train Loss: 0.5325 | Train F1: 0.7791 
+2026-11-28 23:38:35 | Epoch 11/17
+2026-11-28 23:39:43 | Train Loss: 0.5331 | Train F1: 0.7758 
+2026-11-28 23:39:43 | Epoch 12/17
+2026-11-28 23:40:22 | Train Loss: 0.5048 | Train F1: 0.7851 
+2026-11-28 23:40:22 | Epoch 13/17
+2026-11-28 23:41:27 | Train Loss: 0.4862 | Train F1: 0.8014 
+2026-11-28 23:41:27 | Epoch 14/17
+2026-11-28 23:42:28 | Train Loss: 0.4844 | Train F1: 0.8048 
+2026-11-28 23:42:28 | Epoch 15/17
+2026-11-28 23:43:29 | Train Loss: 0.4676 | Train F1: 0.8022 
+2026-11-28 23:43:29 | Epoch 16/17
+2026-11-28 23:44:33 | Train Loss: 0.4618 | Train F1: 0.8119 
+2026-11-28 23:44:33 | Epoch 17/17
+2026-11-28 23:45:31 | Train Loss: 0.4511 | Train F1: 0.8153 
+2026-11-28 23:45:38 | =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-11-28 23:45:38 | Treinamento final concluído!
+2026-11-28 23:45:38 | =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+2026-11-28 23:45:38 | Tempo de treinamento: 15.52 minutos
+2026-11-28 23:45:38 | Modelo salvo em: C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\checkpoints\spatial_block\final_model.pth
+2026-11-28 23:45:38 | Resultados salvos em: C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\results\spatial_block\final_model

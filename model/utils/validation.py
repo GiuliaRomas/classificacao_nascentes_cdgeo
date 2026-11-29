@@ -3,31 +3,21 @@ import pandas as pd
 from scipy.spatial import cKDTree
 from sklearn.model_selection import StratifiedGroupKFold
 
-def create_logo_folds(
-    samples,
-    spatial_groups,
-    group_col="ugrhi_id",
-    id_col="fid"
-):
+def create_logo_folds(samples, spatial_groups, group_col="ugrhi_id", id_col="fid"):
     """
-    Create Leave-One-Group-Out (LOGO) spatial folds.
+    Cria partições espaciais Leave-One-Group-Out (LOGO).
     """
 
     samples_aux = samples.copy()
     groups_aux = spatial_groups[[id_col, group_col]].copy()
 
-    # Normalize FIDs for matching
+    # Normaliza os FIDs para fazer a correspondência
     samples_aux["_join_id"] = pd.to_numeric(
-        samples_aux[id_col].astype(str).str.replace(
-            r"^fid_", "", regex=True
-        ),
+        samples_aux[id_col].astype(str).str.replace(r"^fid_", "", regex=True),
         errors="coerce"
     )
 
-    groups_aux["_join_id"] = pd.to_numeric(
-        groups_aux[id_col],
-        errors="coerce"
-    )
+    groups_aux["_join_id"] = pd.to_numeric(groups_aux[id_col], errors="coerce")
 
     if samples_aux["_join_id"].isna().any():
         raise ValueError("Invalid FIDs in samples.")
@@ -35,7 +25,7 @@ def create_logo_folds(
     if groups_aux["_join_id"].isna().any():
         raise ValueError("Invalid FIDs in spatial groups.")
 
-    # Merge spatial groups
+    # Associa os grupos espaciais
     samples_with_groups = samples_aux.merge(
         groups_aux[["_join_id", group_col]],
         on="_join_id",
@@ -43,24 +33,18 @@ def create_logo_folds(
         validate="many_to_one"
     )
 
-    # Check missing spatial groups
+    # Verifica grupos espaciais ausentes
     if samples_with_groups[group_col].isna().any():
-        missing = samples_with_groups.loc[
-            samples_with_groups[group_col].isna(), id_col
-        ].tolist()
+        missing = samples_with_groups.loc[samples_with_groups[group_col].isna(), id_col].tolist()
 
-        raise ValueError(
-            f"{len(missing)} samples have no spatial group. "
-            f"Examples: {missing[:10]}"
-        )
+        raise ValueError(f"{len(missing)} samples have no spatial group. Examples: {missing[:10]}")
 
-    # Create LOGO folds
+    # Cria partições LOGO
     groups = sorted(samples_with_groups[group_col].unique())
 
     folds = []
 
     for i, group in enumerate(groups, start=1):
-
         val_mask = samples_with_groups[group_col] == group
 
         folds.append({
@@ -88,6 +72,7 @@ def _attach_coords(samples, gdf, id_col="fid", metric_crs="EPSG:5880"):
         samples_aux[id_col].astype(str).str.replace(r"^fid_", "", regex=True),
         errors="coerce"
     )
+
     geo["_join_id"] = pd.to_numeric(geo[id_col], errors="coerce")
 
     if samples_aux["_join_id"].isna().any():
@@ -127,14 +112,9 @@ def create_spatial_block_folds(
     df["block_id"] = by * (bx.max() + 1) + bx
 
     if df["block_id"].nunique() < n_splits:
-        raise ValueError(
-            f"Only {df['block_id'].nunique()} blocks for {n_splits} folds. "
-            f"Reduce block_size."
-        )
+        raise ValueError(f"Only {df['block_id'].nunique()} blocks for {n_splits} folds. Reduce block_size.")
 
-    sgkf = StratifiedGroupKFold(
-        n_splits=n_splits, shuffle=True, random_state=random_state
-    )
+    sgkf = StratifiedGroupKFold(n_splits=n_splits, shuffle=True, random_state=random_state)
 
     folds = []
 

@@ -1,24 +1,27 @@
 fid,path,true_label,predicted_label,confidence
-fid_2016340,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Conservada\fid_2016340.png,Conservada,Moderada,0.7526601552963257
-fid_763841,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Conservada\fid_763841.png,Conservada,Moderada,0.6174037456512451
-fid_886424,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Conservada\fid_886424.png,Conservada,Moderada,0.7078347206115723
-fid_1333149,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Moderada\fid_1333149.png,Moderada,Conservada,0.7725099921226501
-fid_1582410,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Moderada\fid_1582410.png,Moderada,Conservada,0.7902915477752686
-fid_2112250,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Moderada\fid_2112250.png,Moderada,Conservada,0.6545024514198303
-fid_2212514,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Moderada\fid_2212514.png,Moderada,Baixa,0.4972846806049347
-fid_2403341,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Moderada\fid_2403341.png,Moderada,Conservada,0.4869921803474426
-fid_892928,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Moderada\fid_892928.png,Moderada,Baixa,0.5569030046463013
-fid_1511867,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_1511867.png,Baixa,Moderada,0.6638929843902588
-fid_1582416,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_1582416.png,Baixa,Moderada,0.5011017322540283
-fid_1909927,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_1909927.png,Baixa,Moderada,0.7250566482543945
-fid_2093608,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_2093608.png,Baixa,Moderada,0.68952876329422
-fid_2132554,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_2132554.png,Baixa,Moderada,0.7964174747467041
-fid_2386771,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_2386771.png,Baixa,Moderada,0.46289488673210144
-fid_2397233,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_2397233.png,Baixa,Moderada,0.5385404825210571
-fid_468114,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_468114.png,Baixa,Moderada,0.839156448841095
-fid_647039,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_647039.png,Baixa,Moderada,0.5829696655273438
-fid_879935,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_879935.png,Baixa,Moderada,0.6443116664886475
-fid_910861,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Baixa\fid_910861.png,Baixa,Moderada,0.3887154161930084
-fid_1304892,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Não Conservada\fid_1304892.png,Não Conservada,Moderada,0.5067600607872009
-fid_2164179,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Não Conservada\fid_2164179.png,Não Conservada,Baixa,0.6674010753631592
-fid_398802,C:\Users\giuli\OneDrive\Área de Trabalho\INPE\CDGeo\trab_final\model\data\dataset\treino\Não Conservada\fid_398802.png,Não Conservada,Baixa,0.6120414137840271
+fid_1528268,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Conservada\fid_1528268.png,Conservada,Moderada,0.6851826906204224
+fid_1629074,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Conservada\fid_1629074.png,Conservada,Moderada,0.7159596085548401
+fid_1811332,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Conservada\fid_1811332.png,Conservada,Moderada,0.7306168675422668
+fid_194627,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Conservada\fid_194627.png,Conservada,Moderada,0.7256912589073181
+fid_417628,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Conservada\fid_417628.png,Conservada,Moderada,0.7120907306671143
+fid_478590,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Conservada\fid_478590.png,Conservada,Moderada,0.577174723148346
+fid_603882,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Conservada\fid_603882.png,Conservada,Moderada,0.5584286451339722
+fid_747478,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Conservada\fid_747478.png,Conservada,Moderada,0.5072966814041138
+fid_1096098,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Moderada\fid_1096098.png,Moderada,Conservada,0.6267279982566833
+fid_1230358,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Moderada\fid_1230358.png,Moderada,Baixa,0.5085460543632507
+fid_333036,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Moderada\fid_333036.png,Moderada,Baixa,0.6286277770996094
+fid_432491,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Moderada\fid_432491.png,Moderada,Baixa,0.5945866703987122
+fid_9714,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Moderada\fid_9714.png,Moderada,Baixa,0.6161175966262817
+fid_1085000,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Baixa\fid_1085000.png,Baixa,Moderada,0.677643895149231
+fid_1085906,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Baixa\fid_1085906.png,Baixa,Moderada,0.628483235836029
+fid_172783,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Baixa\fid_172783.png,Baixa,Moderada,0.44574135541915894
+fid_184896,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Baixa\fid_184896.png,Baixa,Não Conservada,0.8200905919075012
+fid_1864347,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Baixa\fid_1864347.png,Baixa,Moderada,0.6515399813652039
+fid_2317099,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Baixa\fid_2317099.png,Baixa,Não Conservada,0.5915524959564209
+fid_368483,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Baixa\fid_368483.png,Baixa,Moderada,0.535027801990509
+fid_389116,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Baixa\fid_389116.png,Baixa,Moderada,0.7398650050163269
+fid_965377,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Baixa\fid_965377.png,Baixa,Moderada,0.4832408130168915
+fid_1976686,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Não Conservada\fid_1976686.png,Não Conservada,Baixa,0.5201513767242432
+fid_23076,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Não Conservada\fid_23076.png,Não Conservada,Baixa,0.5091425180435181
+fid_25607,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Não Conservada\fid_25607.png,Não Conservada,Baixa,0.7411136627197266
+fid_629402,C:\Users\giuli\Desktop\INPE\CDGeo\trab_final\classificacao_nascentes_cdgeo\model\data\dataset\treino\Não Conservada\fid_629402.png,Não Conservada,Baixa,0.6248367428779602

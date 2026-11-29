@@ -1,127 +1,71 @@
 fid,conjunto,classe_original,classe_revisada,status,motivo
 20712,treino,baixa,moderada,valida,-
-25518,treino,baixa,moderada,valida,-
 37827,treino,baixa,não preservada,valida,-
 42081,treino,baixa,moderada,valida,-
-45327,treino,baixa,moderada,valida,-
-55256,treino,baixa,moderada,valida,-
 69845,treino,baixa,moderada,valida,-
 83190,treino,baixa,moderada,valida,-
 105851,treino,baixa,não preservada,valida,-
-110688,treino,baixa,moderada,valida,-
 118356,treino,baixa,preservada,valida,-
-131288,treino,baixa ,não preservada,valida,-
 134336,treino,baixa,moderada,valida,-
-130775,treino,baixa,baixa,invalida,não centralizado
 134576,treino,baixa,baixa,invalida,não centralizado
-142298,treino,baixa,moderada,valida,-
-145413,treino,baixa,preservada,valida,-
 146823,treino,baixa,não preservada,valida,-
 149320,treino,baixa,moderada,valida,-
-158402,treino,baixa,moderada,valida,-
 164874,treino,baixa,preservada,valida,-
-167143,treino,baixa,preservada,valida,-
 169517,treino,baixa,não preservada,valida,-
 170836,treino,baixa,moderada,valida,-
 171791,treino,baixa,moderada,valida,-
 174929,treino,baixa,não preservada,valida,-
-207879,treino,baixa,moderada,valida,-
-213974,treino,baixa,moderada,valida,-
 225657,treino,baixa,baixa,invalida,não centralizado
-242225,treino,baixa,não preservada,valida,-
-257346,treino,baixa,baixa,invalida,sem app
 262125,treino,baixa,preservada,valida,-
-295620,treino,baixa,não preservada,valida,-
-311203,treino,baixa,moderada,valida,-
-333036,treino,baixa,moderada,valida,-
-344936,treino,baixa ,não preservada,valida,-
 359770,treino,baixa,baixa,invalida,não centralizado
-364395,treino,baixa,baixa,invalida,sem app
-383897,treino,baixa,moderada,valida,-
 385142,treino,baixa,baixa,valida,não centralizado
-398802,treino,baixa,não preservada,valida,-
-410169,treino,baixa,moderada,valida,-
 426173,treino,baixa,baixa,invalida,cor estranha
 431121,treino,baixa,não preservada,valida,-
 436875,treino,baixa,moderada,valida,-
-443045,treino,baixa,moderada,valida,-
-460230,treino,baixa,moderada,valida,-
 483990,treino,baixa,não preservada,valida,-
-492114,treino,baixa,moderada,valida,-
 502607,treino,baixa,moderada,valida,-
-508335,treino,baixa,moderada,valida,-
 516616,treino,baixa,moderada,valida,-
 518721,treino,baixa,não preservada,valida,-
 535037,treino,baixa,moderada,valida,-
-544566,treino,baixa,moderada,valida,-
 549734,treino,baixa,baixa,invalida,não centralizado
 551939,treino,baixa,moderada,valida,-
 578599,treino,baixa,não preservada,valida,-
 582014,treino,baixa,moderada,valida,-
-583174,treino,baixa,moderada,valida,-
-600665,treino,baixa,baixa,invalida,não centralizado
 602821,treino,baixa,preservada,valida,-
 626411,treino,baixa,preservada,valida,talvez silvicultura
 626450,treino,baixa,preservada,valida,talvez silvicultura
 626568,treino,baixa,preservada,valida,talvez silvicultura
 626743,treino,baixa,preservada,valida,talvez silvicultura
 627178,treino,baixa,preservada,valida,talvez silvicultura
-629402,treino,baixa,não preservada,valida,-
-636139,treino,baixa,moderada,valida,-
 639552,treino,baixa,moderada,valida,-
 674743,treino,baixa,moderada,valida,-
 680579,treino,baixa,não preservada,valida,-
 681395,treino,baixa,moderada,valida,-
-693427,treino,baixa,moderada,valida,-
-704771,treino,baixa,moderada,valida,-
-706868,treino,baixa,moderada,valida,-
-709248,treino,baixa,moderada,valida,-
-731311,treino,baixa,não preservada,valida,-
 735302,treino,baixa,não preservada,valida,-
 740719,treino,baixa,baixa,invalida,não centralizado
 749195,treino,baixa,baixa,invalida,sem app
-751259,treino,baixa,preservada,valida,-
-756150,treino,baixa,moderada,valida,-
 766146,treino,baixa,não preservada,valida,-
-774232,treino,baixa,não preservada,valida,-
 775573,treino,baixa,não preservada,valida,-
 788432,treino,baixa,moderada,valida,-
-791195,treino,baixa,moderada,valida,-
 798995,treino,baixa,moderada,valida,-
 803908,treino,baixa,moderada,valida,-
-820306,treino,baixa,moderada,valida,-
 844440,treino,baixa,moderada,valida,-
 844912,treino,baixa,moderada,valida,-
 847155,treino,baixa,baixa,invalida,não centralizado
-847595,treino,baixa,moderada,valida,-
-878161,treino,baixa,moderada,valida,-
 878809,treino,baixa,moderada,valida,-
-885211,treino,baixa,não preservada,valida,-
-885977,treino,baixa,moderada,valida,-
-892276,treino,baixa,moderada,valida,-
-892928,treino,baixa,moderada,valida,-
 901559,treino,baixa,moderada,valida,-
 902327,treino,baixa,moderada,valida,-
-909718,treino,baixa,moderada,valida,-
-910058,treino,baixa,preservada,valida,-
 919196,treino,baixa,baixa,invalida,app grande
 919873,treino,baixa,não preservada,valida,-
 920565,treino,baixa,moderada,valida,-
-933026,treino,baixa,não preservada,valida,-
-934110,treino,baixa,moderada,valida,-
 942576,treino,baixa,baixa,invalida,não centralizado
 957363,treino,baixa,moderada,valida,-
-965206,treino,baixa,baixa,invalida,tudo escuro
 970992,treino,baixa,preservada,valida,-
-981967,treino,baixa,baixa,invalida,sem app
 1031308,treino,baixa,moderada,valida,-
-1042816,treino,baixa,baixa,invalida,sem app
 1049911,treino,baixa,baixa,invalida,não centralizado
 1120428,treino,baixa,baixa,invalida,app grande
-1132768,treino,baixa,baixa,invalida,não centralizado
 1166191,treino,baixa,baixa,invalida,app grande
 1172529,treino,baixa,moderada,valida,-
-1181560,treino,baixa,moderada,valida,-
 1225808,treino,baixa,moderada,valida,-
 1228013,treino,baixa,baixa,invalida,sem app
 1229109,treino,baixa,não preservada,valida,-
@@ -130,18 +74,12 @@ fid,conjunto,classe_original,classe_revisada,status,motivo
 1256400,treino,baixa,baixa,invalida,app grande
 1257774,treino,baixa,preservada,valida,-
 1272589,treino,baixa,moderada,valida,-
-1275038,treino,baixa,não preservada,valida,-
-1287787,treino,baixa,não preservada,valida,-
-1289903,treino,baixa,preservada,valida,-
 1295499,treino,baixa,moderada,valida,-
-1317049,treino,baixa,moderada,valida,-
 1343839,treino,baixa,moderada,valida,-
-1360373,treino,baixa,moderada,valida,-
 1365920,treino,baixa,não preservada,valida,-
 1409043,treino,baixa,preservada,valida,-
 1411886,treino,baixa,moderada,valida,-
 1417795,treino,baixa,baixa,invalida,sem app
-1433707,treino,baixa,moderada,valida,-
 1480363,treino,baixa,moderada,valida,-
 1480450,treino,baixa,moderada,valida,-
 1483831,treino,baixa,baixa,invalida,app grande
@@ -150,33 +88,21 @@ fid,conjunto,classe_original,classe_revisada,status,motivo
 1543090,treino,baixa,preservada,valida,-
 1543304,treino,baixa,preservada,valida,-
 1560637,treino,baixa,moderada,valida,-
-1574906,treino,baixa,moderada,valida,-
 1589561,treino,baixa,não preservada,valida,-
-1590517,treino,baixa,baixa,invalida,app grande
-1590975,treino,baixa,moderada,valida,-
-1600543,treino,baixa,moderada,valida,-
 1607966,treino,baixa,moderada,valida,-
-1639845,treino,baixa,moderada,valida,-
-1648793,treino,baixa,moderada,valida,-
 1657794,treino,baixa,não preservada,valida,-
 1811256,treino,baixa,moderada,valida,-
-1811332,treino,baixa,preservada,valida,-
 1817207,treino,baixa,preservada,valida,-
-1825670,treino,baixa,moderada,valida,-
 1826605,treino,baixa,moderada,valida,-
 1851036,treino,baixa,baixa,invalida,sem app
-1895821,treino,baixa,baixa,invalida,sem app
 1913666,treino,baixa,moderada,valida,-
 1918977,treino,baixa,moderada,valida,-
 1949756,treino,baixa,moderada,valida,-
 1958335,treino,baixa,baixa,invalida,sem app
-1964579,treino,baixa,moderada,valida,-
-2002457,treino,baixa,moderada,valida,-
 2104865,treino,baixa,moderada,valida,-
 2113482,treino,baixa,não preservada,valida,-
 2151717,treino,baixa,moderada,valida,-
 2186248,treino,baixa,não preservada,valida,-
-2195218,treino,baixa,baixa,invalida,não centralizado
 2201696,treino,baixa,preservada,valida,-
 2201737,treino,baixa,preservada,valida,-
 2201752,treino,baixa,preservada,valida,-
@@ -189,8 +115,6 @@ fid,conjunto,classe_original,classe_revisada,status,motivo
 2266172,treino,baixa,moderada,valida,-
 2277305,treino,baixa,moderada,valida,-
 2279200,treino,baixa,moderada,valida,-
-2296416,treino,baixa,baixa,invalida,não centralizado
-2309415,treino,baixa,moderada,valida,-
 2312157,treino,baixa,moderada,valida,-
 2332106,treino,baixa,moderada,valida,-
 2333193,treino,baixa,não preservada,valida,-
@@ -199,68 +123,37 @@ fid,conjunto,classe_original,classe_revisada,status,motivo
 51597,treino,não preservada,baixa,valida,-
 90178,treino,não preservada,moderada,valida,-
 94408,treino,não preservada,baixa,valida,-
-97013,treino,não preservada,baixa,valida,-
 106309,treino,não preservada,baixa,valida,-
-124785,treino,não preservada,moderada,valida,-
 142172,treino,não preservada,preservada,valida,-
-143745,treino,não preservada,baixa,valida,-
-148251,treino,não preservada,baixa,valida,-
 169775,treino,não preservada,baixa,valida,-
-183608,treino,não preservada,baixa,valida,-
-184896,treino,não preservada,baixa,valida,-
 225273,treino,não preservada,baixa,valida,-
 241869,treino,não preservada,não preservada,invalida,sem app
 242167,treino,não preservada,baixa,valida,-
 243784,treino,não preservada,baixa,valida,-
 254898,treino,não preservada,baixa,valida,-
 261544,treino,não preservada,baixa,valida,-
-266653,treino,não preservada,baixa,valida,-
 275023,treino,não preservada,baixa,valida,-
-288863,treino,não preservada,baixa,valida,-
 299637,treino,não preservada,baixa,valida,-
 308995,treino,não preservada,moderada,valida,-
-314671,treino,não preservada,baixa,valida,-
-318003,treino,não preservada,baixa,valida,-
-324016,treino,não preservada,baixa,valida,-
 364537,treino,não preservada,baixa,valida,-
-368483,treino,não preservada,baixa,valida,-
-387499,treino,não preservada,baixa,valida,-
-387502,treino,não preservada,baixa,valida,-
-387575,treino,não preservada,moderada,valida,-
 400945,treino,não preservada,baixa,valida,-
-402106,treino,não preservada,baixa,valida,-
-418466,treino,não preservada,baixa,valida,-
 428336,treino,não preservada,moderada,valida,-
-430166,treino,não preservada,baixa,valida,-
 433431,treino,não preservada,baixa,valida,-
 442163,treino,não preservada,baixa,valida,-
-444128,treino,não preservada,baixa,valida,-
 447183,treino,não preservada,moderada,valida,-
-452414,treino,não preservada,baixa,valida,-
 455397,treino,não preservada,baixa,valida,-
-456195,treino,não preservada,baixa,valida,-
-457504,treino,não preservada,baixa,valida,-
 466917,treino,não preservada,baixa,valida,-
 489170,treino,não preservada,preservada,valida,-
 489585,treino,não preservada,preservada,valida,-
-508336,treino,não preservada,moderada,valida,-
-509723,treino,não preservada,baixa,valida,-
-518057,treino,não preservada,baixa,valida,-
-529970,treino,não preservada,baixa,valida,-
-538486,treino,não preservada,não preservada,invalida,não centralizado
 541225,treino,não preservada,não preservada,invalida,tudo escuro
-544918,treino,não preservada,moderada,valida,-
 547978,treino,não preservada,baixa,valida,-
 567120,treino,não preservada,baixa,valida,-
 568360,treino,não preservada,baixa,valida,-
 569857,treino,não preservada,baixa,valida,-
 571088,treino,não preservada,baixa,valida,-
-571767,treino,não preservada,moderada,valida,-
 604310,treino,não preservada,moderada,valida,-
 608134,treino,não preservada,baixa,valida,-
-611653,treino,não preservada,baixa,valida,-
 618390,treino,não preservada,preservada,valida,-
-620693,treino,não preservada,baixa,valida,-
 626369,treino,não preservada,preservada,valida,-
 626446,treino,não preservada,preservada,valida,-
 626447,treino,não preservada,preservada,valida,-
@@ -271,72 +164,44 @@ fid,conjunto,classe_original,classe_revisada,status,motivo
 626855,treino,não preservada,preservada,valida,-
 626996,treino,não preservada,preservada,valida,-
 634453,treino,não preservada,baixa,valida,-
-651673,treino,não preservada,baixa,valida,-
-682502,treino,não preservada,baixa,valida,-
 688969,treino,não preservada,preservada,valida,-
 688987,treino,não preservada,baixa,valida,-
 699952,treino,não preservada,baixa,valida,-
 727510,treino,não preservada,não preservada,invalida,não centralizado
-732356,treino,não preservada,baixa,valida,-
 793812,treino,não preservada,baixa,valida,-
-802629,treino,não preservada,baixa,valida,-
-813849,treino,não preservada,baixa,valida,-
-877744,treino,não preservada,baixa,valida,-
-878185,treino,não preservada,baixa,valida,-
-879812,treino,não preservada,moderada,valida,-
 887602,treino,não preservada,baixa,valida,-
-898384,treino,não preservada,baixa,valida,-
 910158,treino,não preservada,baixa,valida,-
-910302,treino,não preservada,baixa,valida,-
 920457,treino,não preservada,baixa,valida,-
 923430,treino,não preservada,preservada,valida,-
 923988,treino,não preservada,preservada,valida,-
 925441,treino,não preservada,baixa,valida,-
-931900,treino,não preservada,baixa,valida,-
 934473,treino,não preservada,baixa,valida,-
 938198,treino,não preservada,baixa,valida,-
-956379,treino,não preservada,baixa,valida,-
 956548,treino,não preservada,moderada,valida,-
-956799,treino,não preservada,baixa,valida,-
 963033,treino,não preservada,baixa,valida,-
 985576,treino,não preservada,baixa,valida,-
 985872,treino,não preservada,baixa,valida,-
-998625,treino,não preservada,baixa,valida,-
 1029797,treino,não preservada,baixa,valida,-
 1057097,treino,não preservada,baixa,valida,-
-1060944,treino,não preservada,baixa,valida,-
-1085124,treino,não preservada,baixa,valida,-
-1087397,treino,não preservada,baixa,valida,-
 1107898,treino,não preservada,moderada,valida,-
-1115331,treino,não preservada,moderada,valida,-
-1187630,treino,não preservada,baixa,valida,-
 1227121,treino,não preservada,preservada,valida,-
 1230004,treino,não preservada,moderada,valida,-
 1231930,treino,não preservada,preservada,valida,-
 1235188,treino,não preservada,baixa,valida,-
-1244272,treino,não preservada,baixa,valida,-
 1252041,treino,não preservada,baixa,valida,-
 1256179,treino,não preservada,moderada,valida,-
-1257432,treino,não preservada,moderada,valida,-
-1258841,treino,não preservada,preservada,valida,-
 1265561,treino,não preservada,preservada,valida,-
 1298081,treino,não preservada,moderada,valida,-
 1312596,treino,não preservada,baixa,valida,-
 1343473,treino,não preservada,baixa,valida,-
 1357915,treino,não preservada,baixa,valida,-
 1366592,treino,não preservada,moderada,valida,-
-1403300,treino,não preservada,baixa,valida,-
 1404475,treino,não preservada,moderada,valida,-
 1449241,treino,não preservada,baixa,valida,-
-1451751,treino ,não preservada,baixa,valida,-
-1467366,treino,não preservada,moderada,valida,-
 1469223,treino,não preservada,moderada,valida,-
 1471221,treino,não preservada,moderada,valida,-
 1472603,treino,não preservada,moderada,valida,-
 1477830,treino,não preservada,moderada,valida,-
-1485921,treino,não preservada,baixa,valida,-
-1486321,treino,não preservada,baixa,valida,-
-1487292,treino,não preservada,baixa,valida,-
 1504581,treino,não preservada,baixa,valida,-
 1524532,treino,não preservada,baixa,valida,-
 1527210,treino,não preservada,moderada,valida,-
@@ -344,46 +209,29 @@ fid,conjunto,classe_original,classe_revisada,status,motivo
 1543138,treino,não preservada,preservada,valida,-
 1543141,treino,não preservada,preservada,valida,-
 1543149,treino,não preservada,preservada,valida,-
-1551844,treino,não preservada,baixa,valida,-
-1553889,treino,não preservada,baixa,valida,-
-1582416,treino,não preservada,baixa,valida,-
 1595787,treino,não preservada,preservada,valida,-
 1649671,treino,não preservada,baixa,valida,-
 1743323,treino,não preservada,baixa,valida,-
-1747929,treino,não preservada,baixa,valida,-
 1794309,treino,não preservada,baixa,valida,-
 1798020,treino,não preservada,baixa,valida,-
 1905103,treino,não preservada,moderada,valida,-
-1908675,treino,não preservada,baixa,valida,-
-1911653,treino,não preservada,baixa,valida,-
 1913745,treino,não preservada,baixa,valida,-
 1948425,treino,não preservada,moderada,valida,-
-1952373,treino,não preservada,baixa,valida,-
 1955061,treino,não preservada,baixa,valida,-
 1955244,treino,não preservada,moderada,valida,-
-1959998,treino,não preservada,baixa,valida,-
-1990846,treino,não preservada,moderada,valida,-
 1992603,treino,não preservada,baixa,valida,-
 1996508,treino,não preservada,baixa,valida,-
 2003845,treino,não preservada,não preservada,invalida,sem app
-2003864,treino,não preservada,moderada,valida,-
-2068215,treino,não preservada,baixa,valida,-
 2071746,treino,não preservada,baixa,valida,-
 2082958,treino,não preservada,moderada,valida,-
-2094134,treino,não preservada,baixa,valida,-
 2140649,treino,não preservada,moderada,valida,-
-2169700,treino,não preservada,preservada,valida,-
 2201736,treino,não preservada,preservada,valida,-
 2202206,treino,não preservada,preservada,valida,-
 2202503,treino,não preservada,preservada,valida,-
-2212295,treino,não preservada,baixa,valida,-
-2212514,treino,não preservada,moderada,valida,-
 2215347,treino,não preservada,não preservada,invalida,faixa branca
 2232762,treino,não preservada,baixa,valida,-
 2254964,treino,não preservada,moderada,valida,-
-2255968,treino,não preservada,baixa,valida,-
 2282581,treino,não preservada,moderada,valida,-
-2284788,treino,não preservada,moderada,valida,-
 2288844,treino,não preservada,baixa,valida,-
 2310230,treino,não preservada,baixa,valida,-
 2312603,treino,não preservada,baixa,valida,-
@@ -392,66 +240,39 @@ fid,conjunto,classe_original,classe_revisada,status,motivo
 2319800,treino,não preservada,baixa,valida,-
 2321715,treino,não preservada,baixa,valida,-
 2322402,treino,não preservada,preservada,valida,-
-2346015,treino,não preservada,baixa,valida,-
 2362925,treino,não preservada,baixa,valida,-
 2380499,treino,não preservada,baixa,valida,-
-2386771,treino,não preservada,baixa,valida,-
 2387626,treino,não preservada,moderada,valida,-
-2395640,treino,não preservada,moderada,valida,-
-2403874,treino,não preservada,baixa,valida,-
-2405675,treino,não preservada,baixa,valida,-
 37581,treino,preservada,não preservada,valida,-
 48236,treino,preservada,moderada,valida,-
-76238,treino,preservada,moderada,valida,-
 98933,treino,preservada,moderada,valida,-
-142645,treino,preservada,baixa,valida,-
 172059,treino,preservada,preservada,invalida,duplicada
 207359,treino,preservada,moderada,valida,-
 325315,treino,preservada,moderada,valida,-
-359983,treino,preservada,preservada,invalida,app grande
 487514,treino,preservada,baixa,valida,-
 487517,treino,preservada,não preservada,valida,-
 487518,treino,preservada,moderada,valida,-
-504774,treino,preservada,não preservada,valida,-
-668536,treino,preservada,moderada,valida,-
 710117,treino,preservada,baixa,valida,-
-718708,treino,preservada,moderada,valida,-
-781630,treino,preservada,moderada,valida,-
 783988,treino,preservada,moderada,valida,-
 799345,treino,preservada,não preservada,valida,-
 834893,treino,preservada,moderada,valida,-
 866847,treino,preservada,moderada,valida,-
 868362,treino,preservada,baixa,valida,-
 880473,treino,preservada,moderada,valida,-
-910861,treino,preservada,baixa,valida,-
 933489,treino,preservada,não preservada,valida,-
 963741,treino,preservada,preservada,invalida,app grande
-1085906,treino,preservada,baixa,valida,-
 1122063,treino,preservada,baixa,valida,-
-1150337,treino,preservada,moderada,valida,-
-1221141,treino,preservada,baixa,valida,-
 1243913,treino,preservada,não preservada,valida,-
 1287097,treino,preservada,não preservada,valida,-
 1289981,treino,preservada,baixa,valida,-
 1328428,treino,preservada,baixa,valida,-
-1333149,treino,preservada,moderada,valida,-
-1466109,treino,preservada,não preservada,valida,-
-1511867,treino,preservada,baixa,valida,-
-1521827,treino,preservada,baixa,valida,-
 1787224,treino,preservada,moderada,valida,-
-1893798,treino,preservada,não preservada,valida,-
 1976942,treino,preservada,não preservada,valida,-
 1994075,treino,preservada,moderada,valida,-
 2035063,treino,preservada,não preservada,valida,-
 2055956,treino,preservada,não preservada,valida,-
 2113441,treino,preservada,baixa,valida,-
 2113680,treino,preservada,baixa,valida,-
-2397233,treino,preservada,baixa,valida,-
-2403341,treino,preservada,moderada,valida,-
-12139,treino,moderada,preservada,valida,-
-13313,treino,moderada,preservada,valida,-
-34187,treino,moderada,baixa,valida,-
-34784,treino,moderada,preservada,valida,-
 51942,treino,moderada,preservada,valida,-
 65487,treino,moderada,preservada,valida,-
 73213,treino,moderada,não preservada,valida,-
@@ -459,55 +280,29 @@ fid,conjunto,classe_original,classe_revisada,status,motivo
 70333,treino,moderada,preservada,valida,-
 80520,treino,moderada,preservada,valida,-
 81272,treino,moderada,preservada,valida,-
-99606,treino,moderada,preservada,valida,-
 101048,treino,moderada,não preservada,valida,-
 105828,treino,moderada,preservada,valida,-
-119753,treino,moderada,preservada,valida,-
 156967,treino,moderada,baixa,valida,-
 172345,treino,moderada,preservada,valida,-
 172423,treino,moderada,preservada,valida,-
-177709,treino,moderada,preservada,valida,-
-179960,treino,moderada,preservada,valida,-
 196853,treino,moderada,não preservada,valida,-
-203040,treino,moderada,preservada,valida,-
-213970,treino,moderada,preservada,valida,-
 228919,treino,moderada,preservada,valida,-
 248304,treino,moderada,moderada,invalida,app grande
-256996,treino,moderada,preservada,valida,-
 263612,treino,moderada,moderada,invalida,app grande
 290430,treino,moderada,preservada,valida,-
 306624,treino,moderada,preservada,valida,-
 309000,treino,moderada,preservada,valida,-
-323900,treino,moderada,moderada,invalida,app grande
 325153,treino,moderada,baixa,valida,-
 348067,treino,moderada,preservada,valida,-
-355754,treino,moderada,preservada,valida,-
-374496,treino,moderada,preservada,valida,-
 382210,treino,moderada,preservada,valida,-
-387463,treino,moderada,preservada,valida,-
-388214,treino,moderada,preservada,valida,-
-389116,treino,moderada,baixa,valida,-
 395769,treino,moderada,não preservada,valida,-
 424690,treino,moderada,baixa,valida,-
-429380,treino,moderada,preservada,valida,-
 432792,treino,moderada,preservada,valida,-
-452970,treino,moderada,preservada,valida,-
 455304,treino,moderada,preservada,valida,-
-457327,treino,moderada,preservada,valida,-
-468114,treino,moderada,baixa,valida,-
-478356,treino,moderada,preservada,valida,-
-478590,treino,moderada,preservada,valida,-
-479690,treino,moderada,preservada,valida,-
 489335,treino,moderada,preservada,valida,-
 498344,treino,moderada,baixa,valida,-
 500372,treino,moderada,preservada,valida,-
-501470,treino,moderada,preservada,valida,-
-501484,treino,moderada,baixa,valida,-
-554931,treino,moderada,moderada,invalida,app grande
-579168,treino,moderada,baixa,valida,-
 593690,treino,moderada,preservada,valida,-
-603882,treino,moderada,preservada,valida,-
-624972,treino,moderada,preservada,valida,-
 626382,treino,moderada,preservada,valida,-
 626420,treino,moderada,preservada,valida,-
 626438,treino,moderada,preservada,valida,-
@@ -518,46 +313,27 @@ fid,conjunto,classe_original,classe_revisada,status,motivo
 627100,treino,moderada,preservada,valida,-
 627101,treino,moderada,moderada,invalida,duplicada
 627297,treino,moderada,preservada,valida,-
-647039,treino,moderada,baixa,valida,-
-651041,treino,moderada,preservada,valida,-
-654605,treino,moderada,baixa,valida,-
 676866,treino,moderada,baixa,valida,-
 704271,treino,moderada,preservada,valida,-
 712938,treino,moderada,preservada,valida,-
-716303,treino,moderada,preservada,valida,-
 719865,treino,moderada,preservada,valida,-
-726727,treino,moderada,moderada,invalida,não centralizado
 734993,treino,moderada,preservada,valida,-
-746327,treino,moderada,preservada,valida,-
-747478,treino,moderada,preservada,valida,-
 752434,treino,moderada,preservada,valida,-
 759945,treino,moderada,preservada,valida,-
-760993,treino,moderada,baixa,valida,-
 762586,treino,moderada,preservada,valida,-
-762765,treino,moderada,baixa,valida,-
-763460,treino,moderada,baixa,valida,-
-763841,treino,moderada,preservada,valida,-
-780613,treino,moderada,preservada,valida,-
 780794,treino,moderada,preservada,valida,-
-782748,treino,moderada,preservada,valida,-
 791486,treino,moderada,preservada,valida,-
 795005,treino,moderada,preservada,valida,-
 814631,treino,moderada,preservada,valida,-
 820004,treino,moderada,preservada,valida,-
 820261,treino,moderada,baixa,valida,-
 820835,treino,moderada,preservada,valida,-
-823494,treino,moderada,preservada,valida,-
-824604,treino,moderada,preservada,valida,-
 831220,treino,moderada,preservada,valida,-
-849194,treino,moderada,preservada,valida,-
 868295,treino,moderada,preservada,valida,-
-876305,treino,moderada,preservada,valida,-
 881314,treino,moderada,baixa,valida,-
 882511,treino,moderada,preservada,valida,-
-885473,treino,moderada,preservada,valida,-
 904691,treino,moderada,preservada,valida,-
 906666,treino,moderada,preservada,valida,-
-910453,treino,moderada,preservada,valida,-
 912475,treino,moderada,preservada,valida,-
 912999,treino,moderada,moderada,invalida,app grande
 915158,treino,moderada,moderada,invalida,app grande
@@ -567,18 +343,11 @@ fid,conjunto,classe_original,classe_revisada,status,motivo
 926259,treino,moderada,não preservada,valida,-
 930047,treino,moderada,preservada,valida,-
 943337,treino,moderada,preservada,valida,-
-949839,treino,moderada,preservada,valida,-
 982104,treino,moderada,baixa,valida,-
-1004354,treino,moderada,preservada,valida,-
 1016991,treino,moderada,preservada,valida,-
 1039790,treino,moderada,preservada,valida,-
-1040773,treino,moderada,preservada,valida,-
 1074222,treino,moderada,não preservada,valida,-
-1098016,treino,moderada,preservada,valida,-
-1114461,treino,moderada,preservada,valida,-
 1127787,treino,moderada,preservada,valida,-
-1150234,treino,moderada,preservada,valida,-
-1156148,treino,moderada,preservada,valida,-
 1175347,treino,moderada,preservada,valida,-
 1190998,treino,moderada,moderada,invalida,sem app
 1196136,treino,moderada,não preservada,valida,-
@@ -587,99 +356,333 @@ fid,conjunto,classe_original,classe_revisada,status,motivo
 1201959,treino,moderada,baixa,valida,-
 1219516,treino,moderada,não preservada,valida,-
 1221333,treino,moderada,preservada,valida,-
-1224900,treino,moderada,baixa,valida,-
 1224986,treino,moderada,preservada,valida,-
 1226608,treino,moderada,preservada,valida,-
 1230253,treino,moderada,baixa,valida,-
-1233173,treino,moderada,preservada,valida,-
 1239472,treino,moderada,preservada,valida,-
 1239693,treino,moderada,preservada,valida,-
 1245289,treino,moderada,não preservada,valida,-
-1258859,treino,moderada,preservada,valida,-
-1278228,treino,moderada,não preservada,valida,-
-1289998,treino,moderada,baixa,valida,-
 1320612,treino,moderada,preservada,valida,-
 1332630,treino,moderada,preservada,valida,-
 1363696,treino,moderada,preservada,valida,-
 1370905,treino,moderada,preservada,valida,-
-1382095,treino,moderada,preservada,valida,-
-1389798,treino,moderada,não preservada,valida,-
-1404113,treino,moderada,preservada,valida,-
 1404429,treino,moderada,preservada,valida,-
 1414211,treino,moderada,preservada,valida,-
-1416560,treino,moderada,preservada,valida,-
 1424896,treino,moderada,não preservada,valida,-
 1446335,treino,moderada,preservada,valida,-
 1450447,treino,moderada,baixa,valida,-
-1455912,treino,moderada,baixa,valida,-
 1470038,treino,moderada,baixa,valida,-
-1486295,treino,moderada,preservada,valida,-
-1486454,treino,moderada,preservada,valida,-
 1491798,treino,moderada,preservada,valida,-
 1496241,treino,moderada,não preservada,valida,-
 1508104,treino,moderada,não preservada,valida,-
 1515547,treino,moderada,moderada,invalida,cor estranha
 1525028,treino,moderada,preservada,valida,-
-1553132,treino,moderada,baixa,valida,-
 1562217,treino,moderada,moderada,invalida,não centralizado
-1569973,treino,moderada,preservada,valida,-
 1570127,treino,moderada,baixa,valida,-
 1588599,treino,moderada,baixa,valida,-
 1596311,treino,moderada,não preservada,valida,-
-1599841,treino,moderada,preservada,valida,-
-1629074,treino,moderada,preservada,valida,-
 1636897,treino,moderada,preservada,valida,-
 1641839,treino,moderada,preservada,valida,-
 1677326,treino,moderada,baixa,valida,-
 1687137,treino,moderada,preservada,valida,-
-1711626,treino,moderada,não preservada,valida,-
 1714290,treino,moderada,preservada,valida,-
 1715839,treino,moderada,preservada,valida,-
-1724180,treino,moderada,preservada,valida,-
-1764842,treino,moderada,preservada,invalida,sem app
-1779858,treino,moderada,baixa,valida,-
-1820652,treino,moderada,moderada,invalida,não centralizado
-1822474,treino,moderada,preservada,valida,-
 1826885,treino,moderada,baixa,valida,-
-1861644,treino,moderada,baixa,valida,-
 1877260,treino,moderada,baixa,valida,-
 1905074,treino,moderada,preservada,valida,-
-1915127,treino,moderada,preservada,valida,-
-1917150,treino,moderada,preservada,valida,-
 1924060,treino,moderada,baixa,valida,-
 1925141,treino,moderada,preservada,valida,-
-1998522,treino,moderada,moderada,invalida,app grande
-2020846,treino,moderada,preservada,valida,-
 2032214,treino,moderada,não preservada,valida,-
-2045669,treino,moderada,preservada,valida,-
-2050043,treino,moderada,preservada,valida,-
 2069248,treino,moderada,preservada,valida,-
 2081555,treino,moderada,baixa,valida,-
 2085306,treino,moderada,preservada,valida,-
-2087170,treino,moderada,preservada,valida,-
 2096667,treino,moderada,preservada,valida,-
-2098483,treino,moderada,moderada,invalida,sem app
 2116486,treino,moderada,preservada,valida,-
 2120735,treino,moderada,preservada,valida,-
 2151644,treino,moderada,baixa,valida,-
-2157956,treino,moderada,preservada,valida,-
-2188261,treino,moderada,preservada,valida,-
 2195899,treino,moderada,preservada,valida,-
-2197022,treino,moderada,preservada,valida,-
 2202186,treino,moderada,preservada,valida,-
 2202260,treino,moderada,preservada,valida,-
 2206416,treino,moderada,preservada,valida,-
 2272643,treino,moderada,preservada,valida,-
 2278030,treino,moderada,preservada,valida,-
-2279885,treino,moderada,preservada,valida,-
 2297871,treino,moderada,preservada,valida,-
 2310734,treino,moderada,preservada,valida,-
-2317099,treino,moderada,baixa,valida,-
 2321826,treino,moderada,preservada,valida,-
 2334505,treino,moderada,baixa,valida,-
 2336113,treino,moderada,moderada,invalida,não centralizado
-2336344,treino,moderada,preservada,valida,-
-2354213,treino,moderada,preservada,valida,-
-2383447,treino,moderada,preservada,valida,-
-2390404,treino,moderada,preservada,valida,-
 2395093,treino,moderada,baixa,,-
+17936,treino,baixa,moderada,valida,-
+35372,treino,baixa,não preservada,valida,-
+50007,treino,baixa,moderada,valida,-
+213649,treino,baixa,moderada,valida,-
+269856,treino,baixa,moderada,valida,-
+311257,treino,baixa,moderada,valida,-
+326552,treino,baixa,não preservada,valida,-
+354349,treino,baixa,não preservada,valida,-
+370271,treino,baixa,moderada,valida,-
+401025,treino,baixa,moderada,valida,-
+489550,treino,baixa,moderada,valida,-
+540444,treino,baixa,moderada,valida,-
+561441,treino,baixa,moderada,valida,-
+597149,treino,baixa,baixa,invalida,sem app
+626979,treino,baixa,preservada,valida,-
+752426,treino,baixa,não preservada,valida,-
+903876,treino,baixa,baixa,invalida,app grande
+908495,treino,baixa,baixa,invalida,app grande
+933966,treino,baixa,preservada,valida,-
+942375,treino,baixa,preservada,valida,-
+966382,treino,baixa,preservada,valida,-
+972168,treino,baixa,moderada,valida,-
+1192519,treino,baixa,baixa,invalida,sem grande
+1347701,treino,baixa,preservada,valida,-
+1543142,treino,baixa,preservada,valida,-
+1543186,treino,baixa,preservada,valida,-
+1608022,treino,baixa,preservada,valida,-
+1606253,treino,baixa,moderada,valida,-
+1696324,treino,baixa,moderada,valida,-
+1928230,treino,baixa,moderada,valida,-
+1949857,treino,baixa,preservada,valida,-
+2201876,treino,baixa,preservada,valida,-
+2300578,treino,baixa,moderada,valida,-
+2327358,treino,baixa,moderada,valida,-
+44400,treino,moderada,preservada,valida,-
+325149,treino,moderada,baixa,valida,-
+339217,treino,moderada,preservada,valida,-
+349950,treino,moderada,baixa,valida,-
+487513,treino,moderada,moderada,invalida,sem app
+489566,treino,moderada,preservada,valida,-
+627200,treino,moderada,preservada,valida,-
+704267,treino,moderada,preservada,valida,-
+780520,treino,moderada,preservada,valida,-
+785127,treino,moderada,preservada,valida,-
+860071,treino,moderada,preservada,valida,-
+1023108,treino,moderada,preservada,valida,-
+1072626,treino,moderada,preservada,valida,-
+1196082,treino,moderada,baixa,valida,-
+1196244,treino,moderada,baixa,valida,-
+1353910,treino,moderada,preservada,valida,-
+1396613,treino,moderada,não preservada,valida,-
+1486181,treino,moderada,preservada,valida,-
+1542795,treino,moderada,preservada,valida,-
+1543377,treino,moderada,preservada,valida,-
+1559914,treino,moderada,baixa,valida,-
+1564121,treino,moderada,não preservada,valida,-
+1595788,treino,moderada,preservada,valida,-
+1857099,treino,moderada,não preservada,valida,-
+1876961,treino,moderada,preservada,valida,-
+2025872,treino,moderada,preservada,valida,-
+2103994,treino,moderada,preservada,valida,-
+2138066,treino,moderada,preservada,valida,-
+2201748,treino,moderada,preservada,valida,-
+2312489,treino,moderada,preservada,valida,-
+2337605,treino,moderada,preservada,valida,-
+2403465,treino,moderada,preservada,valida,-
+28762,treino,não preservada,baixa,valida,-
+139844,treino,não preservada,moderada,valida,-
+143921,treino,não preservada,baixa,valida,-
+150233,treino,não preservada,baixa,valida,-
+210606,treino,não preservada,baixa,valida,-
+257515,treino,não preservada,baixa,valida,-
+283886,treino,não preservada,baixa,valida,-
+370130,treino,não preservada,baixa,valida,-
+382781,treino,não preservada,baixa,valida,-
+400899,treino,não preservada,baixa,valida,-
+626784,treino,não preservada,preservada,valida,-
+626934,treino,não preservada,preservada,valida,-
+636757,treino,não preservada,moderada,valida,-
+701610,treino,não preservada,baixa,valida,-
+785576,treino,não preservada,moderada,valida,-
+864314,treino,não preservada,baixa,valida,-
+878273,treino,não preservada,baixa,valida,-
+902088,treino,não preservada,baixa,valida,-
+909478,treino,não preservada,baixa,valida,-
+917321,treino,não preservada,baixa,valida,-
+990249,treino,não preservada,baixa,valida,-
+1063389,treino,não preservada,baixa,valida,-
+1085734,treino,não preservada,moderada,valida,-
+1105977,treino,não preservada,baixa,valida,-
+1258243,treino,não preservada,baixa,valida,-
+1393633,treino,não preservada,moderada,valida,-
+1494440,treino,não preservada,baixa,valida,-
+1543257,treino,não preservada,preservada,valida,-
+1543303,treino,não preservada,preservada,valida,-
+1606110,treino,não preservada,moderada,valida,-
+1630559,treino,não preservada,moderada,valida,-
+1811541,treino,não preservada,baixa,valida,-
+2226226,treino,não preservada,moderada,valida,-
+71271,treino,preservada,não preservada,valida,-
+779251,treino,preservada,moderada,valida,-
+817652,treino,preservada,não preservada,valida,-
+869667,treino,preservada,moderada,valida,-
+923844,treino,preservada,moderada,valida,-
+1711485,treino,preservada,não preservada,valida,-
+2005716,treino,preservada,moderada,valida,-
+2113427,treino,preservada,baixa,valida,-
+2190092,treino,preservada,preservada,invalida,não centralizado
+2345867,treino,preservada,moderada,valida,-
+25518,treino,baixa,moderada,valida,-
+45327,treino,baixa,moderada,valida,-
+55256,treino,baixa,moderada,valida,-
+130775,treino,baixa,baixa,invalida,não centralizado
+142298,treino,baixa,moderada,valida,-
+145413,treino,baixa,preservada,valida,-
+158402,treino,baixa,moderada,valida,-
+242225,treino,baixa,não preservada,valida,-
+257346,treino,baixa,baixa,invalida,sem app
+311203,treino,baixa,moderada,valida,-
+333036,treino,baixa,moderada,valida,-
+544566,treino,baixa,moderada,valida,-
+629402,treino,baixa,não preservada,valida,-
+636139,treino,baixa,moderada,valida,-
+693427,treino,baixa,moderada,valida,-
+706868,treino,baixa,moderada,valida,-
+709248,treino,baixa,moderada,valida,-
+751259,treino,baixa,preservada,valida,-
+756150,treino,baixa,moderada,valida,-
+791195,treino,baixa,moderada,valida,-
+847595,treino,baixa,moderada,valida,-
+878161,treino,baixa,moderada,valida,-
+885211,treino,baixa,não preservada,valida,-
+909718,treino,baixa,moderada,valida,-
+910058,treino,baixa,preservada,valida,-
+933026,treino,baixa,não preservada,valida,-
+965206,treino,baixa,baixa,invalida,tudo escuro
+981967,treino,baixa,baixa,invalida,sem app
+1042816,treino,baixa,baixa,invalida,sem app
+1181560,treino,baixa,moderada,valida,-
+1275038,treino,baixa,não preservada,valida,-
+1433707,treino,baixa,moderada,valida,-
+1600543,treino,baixa,moderada,valida,-
+1811332,treino,baixa,preservada,valida,-
+1825670,treino,baixa,moderada,valida,-
+1964579,treino,baixa,moderada,valida,-
+2195218,treino,baixa,baixa,invalida,não centralizado
+184896,treino,não preservada,baixa,valida,-
+288863,treino,não preservada,baixa,valida,-
+318003,treino,não preservada,baixa,valida,-
+324016,treino,não preservada,baixa,valida,-
+368483,treino,não preservada,baixa,valida,-
+387575,treino,não preservada,moderada,valida,-
+402106,treino,não preservada,baixa,valida,-
+538486,treino,não preservada,não preservada,invalida,não centralizado
+611653,treino,não preservada,baixa,valida,-
+682502,treino,não preservada,baixa,valida,-
+732356,treino,não preservada,baixa,valida,-
+877744,treino,não preservada,baixa,valida,-
+878185,treino,não preservada,baixa,valida,-
+898384,treino,não preservada,baixa,valida,-
+910302,treino,não preservada,baixa,valida,-
+931900,treino,não preservada,baixa,valida,-
+956379,treino,não preservada,baixa,valida,-
+956799,treino,não preservada,baixa,valida,-
+1087397,treino,não preservada,baixa,valida,-
+1115331,treino,não preservada,moderada,valida,-
+1187630,treino,não preservada,baixa,valida,-
+1244272,treino,não preservada,baixa,valida,-
+1258841,treino,não preservada,preservada,valida,-
+1451751,treino,não preservada,baixa,valida,-
+1485921,treino,não preservada,baixa,valida,-
+1486321,treino,não preservada,baixa,valida,-
+1487292,treino,não preservada,baixa,valida,-
+1747929,treino,não preservada,baixa,valida,-
+1908675,treino,não preservada,baixa,valida,-
+1911653,treino,não preservada,baixa,valida,-
+1952373,treino,não preservada,baixa,valida,-
+1959998,treino,não preservada,baixa,valida,-
+2003864,treino,não preservada,moderada,valida,-
+2169700,treino,não preservada,preservada,valida,-
+2255968,treino,não preservada,baixa,valida,-
+2346015,treino,não preservada,baixa,valida,-
+2403874,treino,não preservada,baixa,valida,-
+76238,treino,preservada,moderada,valida,-
+668536,treino,preservada,moderada,valida,-
+781630,treino,preservada,moderada,valida,-
+1085906,treino,preservada,baixa,valida,-
+1150337,treino,preservada,moderada,valida,-
+1221141,treino,preservada,baixa,valida,-
+1521827,treino,preservada,baixa,valida,-
+34187,treino,moderada,baixa,valida,-
+179960,treino,moderada,preservada,valida,-
+256996,treino,moderada,preservada,valida,-
+355754,treino,moderada,preservada,valida,-
+374496,treino,moderada,preservada,valida,-
+389116,treino,moderada,baixa,valida,-
+457327,treino,moderada,preservada,valida,-
+478356,treino,moderada,preservada,valida,-
+478590,treino,moderada,preservada,valida,-
+603882,treino,moderada,preservada,valida,-
+624972,treino,moderada,preservada,valida,-
+716303,treino,moderada,preservada,valida,-
+726727,treino,moderada,moderada,invalida,não centralizado
+746327,treino,moderada,preservada,valida,-
+747478,treino,moderada,preservada,valida,-
+760993,treino,moderada,baixa,valida,-
+763460,treino,moderada,baixa,valida,-
+780613,treino,moderada,preservada,valida,-
+823494,treino,moderada,preservada,valida,-
+824604,treino,moderada,preservada,valida,-
+849194,treino,moderada,preservada,valida,-
+876305,treino,moderada,preservada,valida,-
+885473,treino,moderada,preservada,valida,-
+1004354,treino,moderada,preservada,valida,-
+1040773,treino,moderada,preservada,valida,-
+1098016,treino,moderada,preservada,valida,-
+1150234,treino,moderada,preservada,valida,-
+1156148,treino,moderada,preservada,valida,-
+1258859,treino,moderada,preservada,valida,-
+1278228,treino,moderada,não preservada,valida,-
+1404113,treino,moderada,preservada,valida,-
+1416560,treino,moderada,preservada,valida,-
+1486295,treino,moderada,preservada,valida,-
+1599841,treino,moderada,preservada,valida,-
+1629074,treino,moderada,preservada,valida,-
+1711626,treino,moderada,não preservada,valida,-
+1724180,treino,moderada,preservada,valida,-
+1779858,treino,moderada,baixa,valida,-
+1915127,treino,moderada,preservada,valida,-
+1917150,treino,moderada,preservada,valida,-
+2020846,treino,moderada,preservada,valida,-
+2050043,treino,moderada,preservada,valida,-
+2087170,treino,moderada,preservada,valida,-
+2157956,treino,moderada,preservada,valida,-
+2188261,treino,moderada,preservada,valida,-
+2279885,treino,moderada,preservada,valida,-
+2317099,treino,moderada,baixa,valida,-
+2354213,treino,moderada,preservada,valida,-
+30509,treino,baixa,baixa,invalida,sem app
+156240,treino,baixa,moderada,valida,-
+192686,treino,baixa,moderada,valida,-
+399249,treino,baixa,moderada,valida,-
+419356,treino,baixa,moderada,valida,-
+677657,treino,baixa,preservada,valida,-
+878959,treino,baixa,baixa,invalida,-
+1230358,treino,baixa,moderada,valida,-
+1341563,treino,baixa,preservada,valida,-
+1368662,treino,baixa,preservada,valida,-
+1789474,treino,baixa,preservada,valida,-
+1907352,treino,baixa,moderada,valida,-
+1961468,treino,baixa,moderada,valida,-
+2012442,treino,baixa,moderada,valida,-
+229539,treino,moderada,preservada,valida,-
+412145,treino,moderada,preservada,valida,-
+901624,treino,moderada,preservada,valida,-
+965377,treino,moderada,baixa,valida,-
+1096104,treino,moderada,preservada,valida,-
+1250400,treino,moderada,preservada,valida,-
+1807733,treino,moderada,preservada,valida,-
+2068915,treino,moderada,preservada,valida,-
+2371480,treino,moderada,preservada,valida,-
+9714,treino,não preservada,moderada,valida,-
+82317,treino,não preservada,baixa,valida,-
+158356,treino,não preservada,baixa,valida,-
+451154,treino,não preservada,moderada,valida,-
+531588,treino,não preservada,baixa,valida,-
+598075,treino,não preservada,baixa,valida,-
+783506,treino,não preservada,baixa,valida,-
+828715,treino,não preservada,baixa,valida,-
+1005570,treino,não preservada,baixa,valida,-
+1464737,treino,não preservada,baixa,valida,-
+1558183,treino,não preservada,preservada,valida,-
+1823833,treino,não preservada,baixa,valida,-
+166704,treino,preservada,moderada,valida,-
