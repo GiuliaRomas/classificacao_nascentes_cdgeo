@@ -57,13 +57,15 @@ def create_logo_folds(samples, spatial_groups, group_col="ugrhi_id", id_col="fid
     return samples_with_groups, folds
 
 def _attach_coords(samples, gdf, id_col="fid", metric_crs="EPSG:5880"):
-    """Adiciona colunas x, y (metros) às amostras, casando pelo FID."""
+    """
+    Adiciona colunas x, y (metros) às amostras, juntando pelo FID.
+    """
 
     if gdf.crs is None:
         raise ValueError("O shapefile precisa ter CRS definido.")
 
     geo = gdf[[id_col, "geometry"]].to_crs(metric_crs).copy()
-    pts = geo.geometry.centroid  # para pontos, é o próprio ponto
+    pts = geo.geometry.centroid  
     geo["x"] = pts.x
     geo["y"] = pts.y
 
@@ -101,8 +103,9 @@ def create_spatial_block_folds(
     id_col="fid"
 ):
     """
-    Spatial Block CV: grade regular de blocos quadrados; blocos inteiros
-    vão para treino ou validação (estratificado por classe quando possível).
+    Spatial Block CV: grade regular de blocos quadrados.
+    Blocos inteiros vão para treino ou validação 
+    (estratificado por classe quando possível).
     """
 
     df = _attach_coords(samples, gdf, id_col=id_col)
